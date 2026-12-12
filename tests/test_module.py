@@ -42,6 +42,11 @@ def test_checksum():
 
     assert Vin('1M8GDM9AXKP042788').verify_checksum()
 
+    # letters whose 49 CFR 565.15 values the VIN above does not exercise
+    assert Vin('5YJ3E1EAXHF000316').verify_checksum()  # Y E F, from issue #19
+    assert Vin('1FALP45V2SF100000').verify_checksum()  # faked: L V F
+    assert Vin('1FTYR10L0YTA12345').verify_checksum()  # faked: Y R L
+
     # faked
     assert not Vin('1M8GDM9AyKP042788').verify_checksum()
 
