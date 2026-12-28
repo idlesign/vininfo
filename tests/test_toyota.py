@@ -44,3 +44,10 @@ def test_toyota_lexus():
     assert details.model.name == ['Lexus ES', 'Toyota Corolla Cross']
     assert details.plant.code == 'G'
     assert details.plant.name == 'Gliwice, Poland'
+
+
+def test_toyota_japan():
+    # faked serials
+    assert Vin('JTND4RBE9L3000001').manufacturer == 'Toyota'  # Corolla
+    assert Vin('JTNKHMBX8J1000001').manufacturer == 'Toyota'  # C-HR
+    assert Vin('JTNB11HK4J3000001').manufacturer == 'Toyota'  # Camry
