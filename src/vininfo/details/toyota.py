@@ -15,15 +15,15 @@ class ToyotaDetails(VinDetails):
 
     body = Detail(('vds', 0), {
         'A': [BODY_SEDAN, BODY_HATCH, BODY_SW],
-        'B': [BODY_SEDAN, BODY_SW],
-        'C': [BODY_SEDAN, BODY_SW],
-        'D': [_LIFTBACK_COUPE, BODY_SEDAN, BODY_SW],
+        'B': [BODY_SEDAN, BODY_HATCH, BODY_SW],
+        'C': [BODY_SEDAN, BODY_HATCH, BODY_SW],
+        'D': [_LIFTBACK_COUPE, BODY_SEDAN, BODY_HATCH, BODY_SW],
         'E': BODY_SEDAN,
         'F': BODY_CABRI,
         'G': [BODY_SEDAN, BODY_SW],
         'H': [BODY_COUPE, BODY_SW],
         'J': BODY_LIFTBACK,
-        'K': [BODY_LIFTBACK, BODY_SEDAN],
+        'K': [BODY_LIFTBACK, BODY_SEDAN, BODY_HATCH, BODY_CROSS],
         'L': BODY_SEDAN,
         'M': BODY_SEDAN,
         'N': BODY_PICKUP,
@@ -45,7 +45,7 @@ class ToyotaDetails(VinDetails):
     doors = Detail(('vds', 0), {
         'A': [DOORS_4, DOORS_5],
         'B': [DOORS_4, DOORS_5],
-        'C': DOORS_4,
+        'C': [DOORS_4, DOORS_5],
         'D': [DOORS_3, DOORS_4, DOORS_5],
         'E': DOORS_4,
         'F': DOORS_2,
@@ -86,7 +86,7 @@ class ToyotaDetails(VinDetails):
 
     drive = Detail(('vds', 0), {
         'B': [DRIVE_2WD, DRIVE_4WD],
-        'C': DRIVE_4WD,
+        'C': [DRIVE_2WD, DRIVE_4WD],
         'D': [DRIVE_2WD, DRIVE_4WD],
         'F': DRIVE_2WD,
         'G': DRIVE_2WD,
