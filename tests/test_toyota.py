@@ -20,7 +20,7 @@ def test_toyota():
     assert details.model.code == 'K'
     assert details.model.name == 'Toyota Camry'
     assert details.body.code == 'B'
-    assert details.body.name == ['Sedan', 'Station Wagon']
+    assert details.body.name == ['Sedan', 'Hatchback', 'Station Wagon']
     assert details.doors.code == 'B'
     assert details.doors.name == ['4', '5']
     assert details.drive.code == 'B'
@@ -51,19 +51,23 @@ def test_toyota_japan():
     vin = Vin('JTND4RBE9L3000001')  # 2020 Corolla Hatchback
     assert vin.manufacturer == 'Toyota'
     assert vin.details.model.name == ['Toyota Corolla', 'Scion iM', 'Toyota Matrix', 'Scion xB']
+    assert vin.details.body.name == ['Liftback Coupe', 'Sedan', 'Hatchback', 'Station Wagon']
     assert vin.details.engine.name == 'M20A-FKS'
     assert vin.details.plant.name == 'Japan'
 
     details = Vin('JTNKHMBX8J1000001').details  # 2018 C-HR
     assert details.model.name == ['Lexus GX', 'Lexus LX', 'Toyota C-HR']
+    assert details.body.name == ['Liftback', 'Sedan', 'Hatchback', 'Crossover']
     assert details.engine.name == ['3ZR-FAE', 'T24A-FTS']
     assert details.doors.name == '5'
     assert details.drive.name == '2WD'
 
     details = Vin('JTNB11HK4J3000001').details  # 2018 Camry
     assert details.model.name == 'Toyota Camry'
+    assert details.body.name == ['Sedan', 'Hatchback', 'Station Wagon']
     assert details.engine.name == 'A25A-FKS'
 
-    details = Vin('JTNC4RBE1L3000001').details  # 2020 Corolla Hatchback
+    details = Vin('JTNC4RBE4L3000001').details  # 2020 Corolla Hatchback
+    assert details.body.name == ['Sedan', 'Hatchback', 'Station Wagon']
     assert details.doors.name == ['4', '5']
     assert details.drive.name == ['2WD', '4WD']
