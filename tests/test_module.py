@@ -4,6 +4,7 @@ import pytest
 
 from vininfo import ValidationError, Vin
 from vininfo.common import Annotatable
+from vininfo.dicts import COUNTRIES
 
 
 def test_validation():
@@ -25,6 +26,23 @@ def test_validation():
 
     with pytest.raises(ValidationError):
          Vin('AAAAAAA:AAAAAAAAA')
+
+
+@pytest.mark.parametrize(('vin', 'manufacturer', 'country', 'region'), [
+    # numbers faked
+    ('HXM12345678901234', 'Xiaomi', 'China', 'Asia'),
+    ('LSV12345678901234', 'SAIC Volkswagen', 'China', 'Asia'),
+    ('DA412345678901234', 'Jeep', 'Egypt', 'Africa'),
+])
+def test_region(vin, manufacturer, country, region):
+    vin = Vin(vin)
+    assert vin.manufacturer == manufacturer
+    assert vin.country == country
+    assert vin.region == region
+
+
+def test_countries_have_region():
+    assert {code for code in COUNTRIES if Vin(f'{code}A12345678901234').region is None} == set()
 
 
 def test_basic():

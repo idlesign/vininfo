@@ -1,7 +1,7 @@
 
 REGIONS = {
-    'ABC': 'Africa',
-    'JKLMNPR': 'Asia',
+    'ABCD': 'Africa',
+    'HJKLMNPR': 'Asia',
     'STUVWXYZ': 'Europe',
     '123457': 'North America',
     '6': 'Oceania',
