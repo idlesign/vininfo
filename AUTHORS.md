@@ -14,3 +14,4 @@ Created by Igor `idle sign` Starikov.
 * Rodrigo Catto <https://github.com/iskigow>
 * sealldev <https://github.com/sealldeveloper>
 * gal-a <https://github.com/gal-a>
+* Jan Jakub Rusak <https://github.com/JRusak>
