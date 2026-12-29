@@ -742,6 +742,7 @@ WMI = {
     'JTJ': 'Lexus',
     'JTK': 'Scion',
     'JTL': 'Scion',
+    'JTN': Toyota(),
     'JW6': 'Mitsubishi Fuso',
     'JY': 'Yamaha',
     'KC4': 'Dodge',
