@@ -16,3 +16,4 @@ Created by Igor `idle sign` Starikov.
 * gal-a <https://github.com/gal-a>
 * Jan Jakub Rusak <https://github.com/JRusak>
 * Manognya Lokesh Reddy <https://github.com/Manognya86>
+* Anand Kasoju <https://github.com/Anandkasoju>
