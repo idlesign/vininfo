@@ -1,12 +1,11 @@
-### Unreleased
+# vininfo changelog
+
+### v2.1.0 [2026-12-30]
 * ++ Add X-Trail to Nissan model code T.
 * ++ Allow 5 doors and 2WD for the Toyota code C.
 * ** Fix missing region for WMIs starting with H and D.
 * ** Fix Report Toyota instead of Scion for JTN.
 * ** Restore Nissan details for 1N4, 1N6, 3N1, 3N8, JN1 and JN8.
-
-# vininfo changelog
-
 
 ### v2.0.0 [2026-11-15]
 * !! Details. `body` attribute no longer carries doors, drive, cab and wheelbase - those are separate attributes now.
