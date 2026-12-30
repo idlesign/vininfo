@@ -15,3 +15,4 @@ Created by Igor `idle sign` Starikov.
 * sealldev <https://github.com/sealldeveloper>
 * gal-a <https://github.com/gal-a>
 * Jan Jakub Rusak <https://github.com/JRusak>
+* Manognya Lokesh Reddy <https://github.com/Manognya86>
