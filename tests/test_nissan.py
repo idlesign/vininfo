@@ -40,9 +40,10 @@ def test_nissan():
     ('1N4BU31D6VC000001', 'Nissan', 'Altima'),
     ('1N6DD26S2WC000001', 'Nissan', ['Truck', 'Xterra (00-04)', 'Frontier']),
     ('3N1AB51D13L000001', 'Nissan Mexico', 'Sentra'),
-    ('3N8BT3BB2NL000001', 'Nissan Mexico', 'Rogue'),  # 2022 Rogue
+    ('3N8BT3BB2NL000001', 'Nissan Mexico', ['Rogue', 'X-Trail']),  # 2022 Rogue
     ('JN1CA21D0VT000001', 'Nissan / Infiniti', ['Armada', 'Titan', 'Maxima']),
     ('JN8AZ08WX3W000001', 'Nissan / Infiniti', ['300Z', '350Z', 'Murano']),
+    ('JN8BT08TX6W000001', 'Nissan / Infiniti', ['Rogue', 'X-Trail']),  # 2006 X-Trail
 ])
 def test_nissan_details_by_wmi(num, manufacturer, model):
 

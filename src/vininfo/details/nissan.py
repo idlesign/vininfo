@@ -16,7 +16,7 @@ class NissanDetails(VinDetails):
         'N': 'Xterra (05-11)',
         'R': 'Pathfinder',
         'S': ['240SX', 'Rogue (08-11)'],
-        'T': 'Rogue',
+        'T': ['Rogue', 'X-Trail'],
         'U': 'Altima',
         'Z': ['300Z', '350Z', 'Murano'],
     })
