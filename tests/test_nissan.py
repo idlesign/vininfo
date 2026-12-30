@@ -1,3 +1,5 @@
+import pytest
+
 from vininfo import Vin
 
 
@@ -30,4 +32,25 @@ def test_nissan():
     assert details.plant.name == ['Tochigi', 'Oppama']
     assert details.serial.code == '000001'
 
+    assert vin.verify_checksum()
+
+
+@pytest.mark.parametrize(('num', 'manufacturer', 'model'), [
+    # faked serials; models confirmed by NHTSA vPIC
+    ('1N4BU31D6VC000001', 'Nissan', 'Altima'),
+    ('1N6DD26S2WC000001', 'Nissan', ['Truck', 'Xterra (00-04)', 'Frontier']),
+    ('3N1AB51D13L000001', 'Nissan Mexico', 'Sentra'),
+    ('3N8BT3BB2NL000001', 'Nissan Mexico', ['Rogue', 'X-Trail']),  # 2022 Rogue
+    ('JN1CA21D0VT000001', 'Nissan / Infiniti', ['Armada', 'Titan', 'Maxima']),
+    ('JN8AZ08WX3W000001', 'Nissan / Infiniti', ['300Z', '350Z', 'Murano']),
+    ('JN8BT08TX6W000001', 'Nissan / Infiniti', ['Rogue', 'X-Trail']),  # 2006 X-Trail
+])
+def test_nissan_details_by_wmi(num, manufacturer, model):
+
+    vin = Vin(num)
+
+    assert vin.manufacturer == manufacturer
+    assert f'{vin.brand}' == f'Nissan ({manufacturer})'
+    assert vin.details.model.name == model
+    assert vin.details.serial.code == '000001'
     assert vin.verify_checksum()
