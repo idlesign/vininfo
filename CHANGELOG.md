@@ -1,3 +1,10 @@
+### Unreleased
+* ++ Add X-Trail to Nissan model code T.
+* ++ Allow 5 doors and 2WD for the Toyota code C.
+* ** Fix missing region for WMIs starting with H and D.
+* ** Fix Report Toyota instead of Scion for JTN.
+* ** Restore Nissan details for 1N4, 1N6, 3N1, 3N8, JN1 and JN8.
+
 # vininfo changelog
 
 
