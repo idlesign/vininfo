@@ -42,7 +42,7 @@ class NissanDetails(VinDetails):
         '5': DOORS_5,
         '6': DOORS_2,
         '7': DOORS_4,
-        '8': DOORS_8,
+        '8': DOORS_4,
     })
 
     engine = Detail(('vds', 0), {

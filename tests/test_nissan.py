@@ -54,3 +54,18 @@ def test_nissan_details_by_wmi(num, manufacturer, model):
     assert vin.details.model.name == model
     assert vin.details.serial.code == '000001'
     assert vin.verify_checksum()
+
+
+@pytest.mark.parametrize('num', [
+    # faked serials; door count confirmed by NHTSA vPIC
+    'JN8AZ08W07W600001',  # 2007 Murano
+    '5N1AN08U05C600001',  # 2005 Xterra
+    '5N1AR18U05C700001',  # 2005 Pathfinder
+])
+def test_nissan_suv_doors(num):
+
+    details = Vin(num).details
+
+    assert details.body.code == '8'
+    assert details.body.name == 'Station Wagon'
+    assert details.doors.name == '4'
